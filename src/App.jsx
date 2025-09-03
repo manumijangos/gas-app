@@ -83,7 +83,7 @@ function App() {
 
   return (
     <div>
-      <img src="public/unir.jpg" alt="Logo UNIR" className="logo" />
+      <img src="/UNIR.jpg" alt="Logo UNIR" className="logo" />
       <h1>Buscador de Gasolineras UNIR</h1>
       <LocationInput setCoords={setCoords} />
       <FilterOptions
